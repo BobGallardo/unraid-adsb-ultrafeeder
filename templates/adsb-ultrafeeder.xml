@@ -14,7 +14,7 @@
   <Category>Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/BobGallardo/unraid-adsb-ultrafeeder/main/templates/adsb-ultrafeeder.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/BobGallardo/unraid-adsb-ultrafeeder/main/assets/icon.svg</Icon>
+  <Icon>https://github.com/BobGallardo/unraid-adsb-ultrafeeder/blob/main/assets/icon.png?raw=true</Icon>
   <ExtraParams>--device-cgroup-rule='c 189:* rwm' --restart=unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
